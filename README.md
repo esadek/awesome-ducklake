@@ -48,6 +48,7 @@ A curated list of awesome [DuckLake](https://ducklake.select/) tools and resourc
 - [DataFusion-DuckLake](https://crates.io/crates/datafusion-ducklake) - DuckLake query engine for Rust, built with DataFusion.
 - [SwanLake](https://github.com/swanlake-io/swanlake) - Arrow Flight SQL server backed by DuckDB, with DuckLake support
 - [pg_ducklake](https://github.com/relytcloud/pg_ducklake) - Postgres extension for managing DuckLake database
+- [Limnos](https://github.com/naaico-tech/limnos) - Self-hosted lakehouse on DuckDB and DuckLake, with an Arrow Flight SQL gateway, per-user table grants, scheduled dbt runs and an admin panel.
 
 ## Resources
 
